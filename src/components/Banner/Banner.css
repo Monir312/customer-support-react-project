@@ -1,0 +1,58 @@
+.card-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-banner::before,
+.card-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 280px;        
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;  
+  opacity: 2;         
+  pointer-events: none;
+}
+
+.card-banner::before {
+  left: 0;
+  background-image: url("/src/assets/vector1.png");
+}
+
+.card-banner::after {
+  right: 0;
+  background-image: url("/src/assets/vector2.png");
+}
+
+
+.card-banner-resolved {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-banner-resolved::before,
+.card-banner-resolved::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 280px;              
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;      
+  opacity: 2;             
+  pointer-events: none;
+}
+
+.card-banner-resolved::before {
+  left: 0;
+  background-image: url("/src/assets/vector1.png");  
+}
+
+.card-banner-resolved::after {
+  right: 0;
+  background-image: url("/src/assets/vector2.png");  
+}
